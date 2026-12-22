@@ -1,0 +1,14 @@
+# Gigabyte binaries and anything derived from them: never commit
+firmware/*
+!firmware/.gitkeep
+build/
+listing/
+*.bin
+*.exe
+*.dll
+*.zip
+*.7z
+
+__pycache__/
+.pytest_cache/
+.venv/

@@ -1,0 +1,6 @@
+py7zr
+capstone
+pefile
+dnfile
+dncil
+pytest

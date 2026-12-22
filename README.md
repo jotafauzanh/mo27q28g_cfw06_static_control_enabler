@@ -6,6 +6,12 @@ Static Control dims the screen when the picture stays still for a while. In the 
 
 **[Download from the Releases page](https://github.com/jotafauzanh/mo27q28g_cfw06_static_control_enabler/releases/latest)**
 
+## What Static Control does
+
+Gigabyte's Static Control behaves much like LG's **ASBL** (Auto Static Brightness Limiter). ASBL is an OLED anti-burn-in feature that gradually dims the screen when it detects a static or low-motion image for too long.
+
+On this Gigabyte monitor, long exposure to a dark image can trigger the dimming too. That can be a problem with content that stays at low brightness for an extended period, such as dark games and films: the picture slowly gets even darker while you are playing or watching.
+
 ## Disclaimer: read this first
 
 **You flash this firmware entirely at your own risk. I am not responsible for any problem that comes from flashing or using it on your monitor.** This includes, but is not limited to:

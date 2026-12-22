@@ -24,6 +24,7 @@ On this Gigabyte monitor, long exposure to a dark image can trigger the dimming 
 Also know that:
 
 - This project is not made, approved or supported by Gigabyte.
+- It was developed with the help of AI: **Claude Opus 5.5** by Anthropic.
 - It has been confirmed working on **one monitor: mine**. Yours may behave differently.
 - It is **only for the MO27Q28G**. Do not flash it on any other model, including the MO27Q28GR.
 

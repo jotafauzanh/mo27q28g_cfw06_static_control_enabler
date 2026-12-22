@@ -10,12 +10,6 @@ Read `README.md`, then `docs/FINDINGS.md`. This work started in a Claude chat (1
 - `patch.py F06` rebuilds that `F06.bin` exactly: SHA-256 `2556b34eb9edf4e580b4854fce253640d32d214dc8359220041625f252166e2d`.
 - 27 tests passed with both firmware images present.
 
-## First task: put this in git
-
-1. `git init`, then check `git status --ignored`. `firmware/`, `build/` and `listing/` must stay ignored.
-2. Commit. Ask the owner for the remote and whether it is private or public before you push.
-3. No license is chosen. Ask the owner.
-
 ## Rules
 
 - Never commit Gigabyte binaries, patched images or disassembly listings. Commit tools and offsets only.

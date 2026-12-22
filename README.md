@@ -39,3 +39,7 @@ python tools/patch.py F06          # writes build/F06_unlocked/
 | `osd_strings.py`, `factory_labels.py` | Decode menu text |
 | `emu.py` | 8051 emulator used by the tests |
 | `pe_disasm.py`, `dotnet_il.py` | Inspect the Windows updater |
+
+## License
+
+[MIT](LICENSE), for the tools and notes in this repository only. Gigabyte firmware is not included or covered.
